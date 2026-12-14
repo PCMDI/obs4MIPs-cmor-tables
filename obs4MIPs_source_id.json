@@ -1178,6 +1178,70 @@
             ],
             "source_version_number":"2.3"
         },
+        "GREP-CMCC-3-0":{
+            "institution_id":"CMCC-MOI-ECMWF-UKMO-ECCC-CNR = Joint research collaboration between CMCC (IT), MOI (FR), ECMWF, UKMO (UK), ECCC (CA), CNR (IT)",
+            "region":[
+                "global"
+            ],
+            "release_year":"2026",
+            "source_description":"Global Ocean Ensemble Physics Reanalysis Product",
+            "source_label":"GREP-CMCC",
+            "source_name":"GREP-CMCC",
+            "source_type":"reanalysis",
+            "source_variables":[
+                "so",
+                "thetao"
+            ],
+            "source_version_number":"3"
+        },
+        "GREP-ECMWF-3-0":{
+            "institution_id":"CMCC-MOI-ECMWF-UKMO-ECCC-CNR = Joint research collaboration between CMCC (IT), MOI (FR), ECMWF, UKMO (UK), ECCC (CA), CNR (IT)",
+            "region":[
+                "global"
+            ],
+            "release_year":"2026",
+            "source_description":"Global Ocean Ensemble Physics Reanalysis Product",
+            "source_label":"GREP-ECMWF",
+            "source_name":"GREP-ECMWF",
+            "source_type":"reanalysis",
+            "source_variables":[
+                "so",
+                "thetao"
+            ],
+            "source_version_number":"3"
+        },
+        "GREP-MOI-3-0":{
+            "institution_id":"CMCC-MOI-ECMWF-UKMO-ECCC-CNR = Joint research collaboration between CMCC (IT), MOI (FR), ECMWF, UKMO (UK), ECCC (CA), CNR (IT)",
+            "region":[
+                "global"
+            ],
+            "release_year":"2026",
+            "source_description":"Global Ocean Ensemble Physics Reanalysis Product",
+            "source_label":"GREP-MOI",
+            "source_name":"GREP-MOI",
+            "source_type":"reanalysis",
+            "source_variables":[
+                "so",
+                "thetao"
+            ],
+            "source_version_number":"3"
+        },
+        "GREP-UKMO-3-0":{
+            "institution_id":"CMCC-MOI-ECMWF-UKMO-ECCC-CNR = Joint research collaboration between CMCC (IT), MOI (FR), ECMWF, UKMO (UK), ECCC (CA), CNR (IT)",
+            "region":[
+                "global"
+            ],
+            "release_year":"2026",
+            "source_description":"Global Ocean Ensemble Physics Reanalysis Product",
+            "source_label":"GREP-UKMO",
+            "source_name":"GREP-UKMO",
+            "source_type":"reanalysis",
+            "source_variables":[
+                "so",
+                "thetao"
+            ],
+            "source_version_number":"3"
+        },
         "GSMAP-gauges-NRT-v6-0":{
             "institution_id":"JAXA",
             "region":[

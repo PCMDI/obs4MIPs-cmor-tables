@@ -90,6 +90,7 @@
             "BCCR":"Bolin Centre for Climate Research - Stockholm University, SE",
             "CAS":"Chinese Academy of Sciences, Beijing, China",
             "CEDA":"Centre for Environmental Data Analysis, RAL Space, STFC Rutherford Appleton Laboratory, Chilton, Didcot; National Centre for Earth Observation, UK",
+            "CMCC-MOI-ECMWF-UKMO-ECCC-CNR":"Joint research collaboration between CMCC (IT), MOI (FR), ECMWF, UKMO (UK), ECCC (CA), CNR (IT)",
             "CMIP-IPO":"CMIP International Project Office, UK",
             "CNES":"Centre national d'etudes spatiales",
             "CRU-UEA":"Climatic Research Unit, University of East Anglia, Norwich, UK",
@@ -2816,6 +2817,30 @@
                 "source":"GPCP SG 2.3 (2016): Global Precipitation Climatology Project Satellite-Gauge",
                 "source_type":"satellite_blended",
                 "source_version_number":"2.3"
+            },
+            "GREP-CMCC-3-0":{
+                "region":"global",
+                "source":"GREP-CMCC 3 (2026): Global Ocean Ensemble Physics Reanalysis Product",
+                "source_type":"reanalysis",
+                "source_version_number":"3"
+            },
+            "GREP-ECMWF-3-0":{
+                "region":"global",
+                "source":"GREP-ECMWF 3 (2026): Global Ocean Ensemble Physics Reanalysis Product",
+                "source_type":"reanalysis",
+                "source_version_number":"3"
+            },
+            "GREP-MOI-3-0":{
+                "region":"global",
+                "source":"GREP-MOI 3 (2026): Global Ocean Ensemble Physics Reanalysis Product",
+                "source_type":"reanalysis",
+                "source_version_number":"3"
+            },
+            "GREP-UKMO-3-0":{
+                "region":"global",
+                "source":"GREP-UKMO 3 (2026): Global Ocean Ensemble Physics Reanalysis Product",
+                "source_type":"reanalysis",
+                "source_version_number":"3"
             },
             "GSMAP-gauges-NRT-v6-0":{
                 "region":"global",
